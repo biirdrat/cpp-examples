@@ -7,6 +7,12 @@ namespace automotive
 
     }
 
+    Vehicle::Vehicle(std::uint8_t speedMPH)
+        : speedMPH(speedMPH)
+    {
+
+    }
+
     std::uint8_t Vehicle::getSpeed()
     {
         return speedMPH;

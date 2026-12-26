@@ -9,6 +9,7 @@ namespace automotive
     {
         public:
             Vehicle();
+            Vehicle(std::uint8_t speedMPH);
             std::uint8_t getSpeed();
         
         private:
