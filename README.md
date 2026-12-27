@@ -140,3 +140,40 @@ cmake --build build --target clean
 - [GCC Documentation](https://gcc.gnu.org/onlinedocs/)
 - [Ninja Documentation](https://ninja-build.org/manual.html)
 - [VS Code C++ Documentation](https://code.visualstudio.com/docs/languages/cpp)
+
+Linux Environment Setup
+
+1. Install Ubuntu 24.04 LTS
+
+For Windows users, Ubuntu can be installed through Windows Subsystem for Linux (WSL2).
+
+Open PowerShell as Administrator:
+
+wsl --install -d Ubuntu-24.04
+
+Restart Windows if required, launch Ubuntu, and create a Linux username and password.
+
+Verify the WSL version:
+
+wsl --list --verbose
+
+The Ubuntu distribution should be running under WSL version 2.
+
+For native Ubuntu installations, skip the WSL installation steps.
+
+2. Update System Packages
+
+Run the following commands in the Ubuntu terminal:
+
+sudo apt update
+sudo apt upgrade -y
+
+3. Install Development Tools
+
+Install the compiler, build tools, debugger, and package discovery utilities:
+
+sudo apt install -y build-essential cmake ninja-build gdb git pkg-config
+
+The build-essential package includes GCC, G++, GNU Make, and essential development headers.
+
+CMake is installed directly through the Ubuntu package manager. No manual installation or PATH configuration is required.
