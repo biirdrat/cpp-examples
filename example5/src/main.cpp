@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cstdio>
 #include "Vehicle.hpp"
 
 int main(int argc, char* argv[])

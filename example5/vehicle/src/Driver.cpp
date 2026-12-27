@@ -6,16 +6,16 @@ namespace personnel
         : age(18), heightCm(67)
     {}
 
-    Driver::Driver(uint8_t age, uint16_t heightCm)
+    Driver::Driver(std::uint8_t age, std::uint16_t heightCm)
         : age(age), heightCm(heightCm)
     {}
 
-    uint8_t Driver::getAge()
+    std::uint8_t Driver::getAge()
     {
         return age;
     }
 
-    uint16_t Driver::getHeight()
+    std::uint16_t Driver::getHeight()
     {
         return heightCm;
     }

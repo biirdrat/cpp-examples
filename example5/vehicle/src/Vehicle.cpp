@@ -7,23 +7,23 @@ namespace automotive
 
     }
 
-    Vehicle::Vehicle(uint8_t age, uint16_t heightCm, std::uint8_t speedMPH)
+    Vehicle::Vehicle(std::uint8_t age, std::uint16_t heightCm, std::uint8_t speedMPH)
         : speedMPH(speedMPH)
     {
         driver = new personnel::Driver(age, heightCm);
     }
 
-    uint8_t Vehicle::getAge()
+    std::uint8_t Vehicle::getAge()
     {
         return driver->getAge();
     }
 
-    uint16_t Vehicle::getHeight()
+    std::uint16_t Vehicle::getHeight()
     {
         return driver->getHeight();
     }
 
-    uint8_t Vehicle::getSpeed()
+    std::uint8_t Vehicle::getSpeed()
     {
         return speedMPH;
     }

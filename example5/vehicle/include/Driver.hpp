@@ -9,13 +9,13 @@ namespace personnel
     {
         public:
             Driver();
-            Driver(uint8_t age, uint16_t heightCm);
-            uint8_t getAge();
-            uint16_t getHeight();
+            Driver(std::uint8_t age, std::uint16_t heightCm);
+            std::uint8_t getAge();
+            std::uint16_t getHeight();
 
         private:
-            uint8_t age;
-            uint16_t heightCm;
+            std::uint8_t age;
+            std::uint16_t heightCm;
 
     };
 }
