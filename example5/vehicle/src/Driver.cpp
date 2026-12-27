@@ -17,6 +17,6 @@ namespace personnel
 
     uint16_t Driver::getHeight()
     {
-        return getHeight();
+        return heightCm;
     }
 }

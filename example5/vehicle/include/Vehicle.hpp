@@ -9,7 +9,7 @@ namespace automotive
     {
         public:
             Vehicle();
-            Vehicle(uint8_t age, uint8_t heightCm, std::uint8_t speedMPH);
+            Vehicle(uint8_t age, uint16_t heightCm, std::uint8_t speedMPH);
             uint8_t getAge();
             uint16_t getHeight();
             uint8_t getSpeed();
