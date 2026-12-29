@@ -165,8 +165,10 @@ For native Ubuntu installations, skip the WSL installation steps.
 
 Run the following commands in the Ubuntu terminal:
 
+```bash
 sudo apt update
 sudo apt upgrade -y
+```
 
 3. Install Development Tools
 
