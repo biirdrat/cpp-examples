@@ -8,7 +8,9 @@ int main(int argc, char* argv[])
     std::string enteredString = argv[1];
 
     std::shared_ptr<std::string> myString = std::make_shared<std::string>("Hello, World!");
+
     std::shared_ptr<std::string> myStringCopy = myString;
+
     std::unique_ptr<std::vector<std::string>> myVector = 
         std::make_unique<std::vector<std::string>>();\
 
@@ -26,6 +28,7 @@ int main(int argc, char* argv[])
     }
 
     std::printf("%s\n", myVector->at(10).c_str());
+    
     std::printf("Entered String: %s\n", myVector->at(11).c_str());
 
     return 0;
